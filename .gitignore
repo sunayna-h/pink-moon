@@ -1,0 +1,23 @@
+# Composer dependencies (install with `composer install`, or upload via FTP to host)
+/vendor/
+
+# Local editor / OS files
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+
+# temp preview/server artifacts
+_preview*.html
+_srv.log
+
+# Local database credentials (copy config.sample.php to config.php)
+/config.php
+
+# User uploads
+/uploads/avatars/*
+/uploads/posts/*
+!/uploads/*/.gitkeep

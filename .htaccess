@@ -1,0 +1,13 @@
+# Force HTTPS — required for the app to install (PWA), for the service worker,
+# and for secure logins. Redirects http:// → https:// once.
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Let the browser revalidate HTML/PHP so updates show without a hard refresh.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(php|html)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
