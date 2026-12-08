@@ -135,7 +135,7 @@
   </section>
 
   <footer>
-    &copy; <?php echo date("Y"); ?> Pink Moon — Hormonal Harmony.
+    &copy; <?php echo date("Y"); ?> Pink Moon — Hormonal harmony between your cycle and mood.
   </footer>
 
   <script src="assets/app.js"></script>

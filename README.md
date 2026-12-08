@@ -1,4 +1,4 @@
-# 🌸 Pink Moon — Hormonal Harmony
+# 🌸 Pink Moon — Hormonal harmony between your cycle and mood
 
 A web app that helps users track their menstrual cycles, log symptoms and moods,
 get cycle predictions, connect with a supportive anonymous community, reach
