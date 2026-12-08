@@ -1,4 +1,4 @@
-/* PeriodTracker service worker.
+/* Pink Moon service worker.
    CSS/JS use network-first so code changes show up immediately when online
    (falling back to cache only when offline). Images/fonts stay cache-first
    for speed. Dynamic PHP pages are never cached. */

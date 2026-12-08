@@ -63,7 +63,7 @@ $icons = ['pair_request' => '🤝', 'pair_approved' => '💚', 'pair_declined' =
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Notifications · PeriodTracker</title>
+<title>Notifications · Pink Moon</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>

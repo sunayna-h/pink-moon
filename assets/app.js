@@ -1,4 +1,4 @@
-/* PeriodTracker — front-end enhancements (vanilla JS, no dependencies).
+/* Pink Moon — front-end enhancements (vanilla JS, no dependencies).
    Themes (light/dark + color palettes), Bangla/English, PWA install,
    animated backdrop, mobile nav, reveals, count-ups, tilt, table filter,
    SOS, and toasts. All motion respects reduced-motion. */
@@ -323,7 +323,7 @@
   /* ---- Install instructions modal (for iOS / unsupported) ---- */
   function showInstallHelp() {
     var ov = document.createElement("div"); ov.className = "sos-overlay";
-    ov.innerHTML = '<div class="sos-modal"><h3>📲 Install PeriodTracker</h3>' +
+    ov.innerHTML = '<div class="sos-modal"><h3>📲 Install Pink Moon</h3>' +
       '<p>Add it to your home screen for a full-screen, app-like experience:</p>' +
       '<div class="sos-line"><span><strong>Android</strong> (Chrome)</span><span>Menu ⋮ → “Install app”</span></div>' +
       '<div class="sos-line"><span><strong>iPhone / iPad</strong> (Safari)</span><span>Share → “Add to Home Screen”</span></div>' +

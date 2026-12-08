@@ -1,5 +1,5 @@
 -- =====================================================================
--- PeriodTracker — sample/demo data for testing
+-- Pink Moon — sample/demo data for testing
 -- Import AFTER project_group10.sql (into the cse370_project database).
 --
 -- Demo logins (password for all three is:  Password1 ):

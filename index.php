@@ -14,7 +14,7 @@
 
   <div class="landing-header">
     <header>
-      <a class="brand" href="index.php" aria-label="PeriodTracker home">
+      <a class="brand" href="index.php" aria-label="Pink Moon home">
         <span class="brand-mark">
           <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
             <defs>
@@ -135,7 +135,7 @@
   </section>
 
   <footer>
-    &copy; <?php echo date("Y"); ?> PeriodTracker — Period Tracker &amp; Mental Health Support Portal.
+    &copy; <?php echo date("Y"); ?> Pink Moon — Hormonal Harmony.
   </footer>
 
   <script src="assets/app.js"></script>

@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 <?php include 'partials/loader.php'; ?>
 
 <header>
-    <a class="brand" href="index.php" aria-label="PeriodTracker home">
+    <a class="brand" href="index.php" aria-label="Pink Moon home">
       <span class="brand-mark">
         <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
           <defs><linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">

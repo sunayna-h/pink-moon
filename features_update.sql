@@ -1,5 +1,5 @@
 -- =====================================================================
--- PeriodTracker — feature update: mood suggestions + social activities
+-- Pink Moon — feature update: mood suggestions + social activities
 -- Run this once on an existing database (safe to re-run).
 --   phpMyAdmin -> cse370_project -> Import -> this file
 -- =====================================================================

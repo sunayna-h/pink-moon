@@ -1,5 +1,5 @@
 -- =====================================================================
--- PeriodTracker — feature update: unique user IDs, partner pairing
+-- Pink Moon — feature update: unique user IDs, partner pairing
 -- (with consent), notifications, and community likes.
 -- Run ONCE on an existing database. Safe to re-run.
 --   phpMyAdmin -> cse370_project -> Import -> this file

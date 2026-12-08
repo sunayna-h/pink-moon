@@ -22,7 +22,7 @@ $__bell = '<a class="nav-bell" href="notifications.php" aria-label="Notification
 include __DIR__ . '/loader.php';
 ?>
 <header data-auth="<?php echo $__auth ? '1' : '0'; ?>">
-  <a class="brand" href="<?php echo $__auth ? 'dashboard.php' : 'index.php'; ?>" aria-label="PeriodTracker home">
+  <a class="brand" href="<?php echo $__auth ? 'dashboard.php' : 'index.php'; ?>" aria-label="Pink Moon home">
     <span class="brand-mark">
       <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
         <defs>

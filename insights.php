@@ -313,7 +313,7 @@ $dash = $circ * ($score / 100);
 
   <!-- ===== Your journey / progress ===== -->
   <h3 style="margin-top:1.6rem;">Your journey so far 🌱</h3>
-  <p class="muted" style="margin-top:0;">Small steps add up. Here's how PeriodTracker has supported you.</p>
+  <p class="muted" style="margin-top:0;">Small steps add up. Here's how Pink Moon has supported you.</p>
   <div class="insights">
     <div class="insight-card"><div class="ic-label">Days logged</div><div class="ic-value grad"><?php echo $journeyDays; ?></div><div class="ic-sub">of self-care</div></div>
     <div class="insight-card"><div class="ic-label">Symptoms tracked</div><div class="ic-value"><?php echo $symCount; ?></div><div class="ic-sub">entries</div></div>

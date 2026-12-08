@@ -1,4 +1,4 @@
-# 🌸 PeriodTracker — Period Tracker & Mental Health Support Portal
+# 🌸 Pink Moon — Hormonal Harmony
 
 A web app that helps users track their menstrual cycles, log symptoms and moods,
 get cycle predictions, connect with a supportive anonymous community, reach

@@ -1,5 +1,5 @@
 <?php
-/* Reusable PeriodTracker brand lockup: SVG flower mark + wordmark.
+/* Reusable Pink Moon brand lockup: SVG flower mark + wordmark.
    Clickable (goes to the right home for the current role), shows a
    pointer cursor, and is not text-selectable. Include after session_start. */
 $brandHome = 'index.php';
@@ -7,7 +7,7 @@ if (isset($_SESSION['user_id'])) {
     $brandHome = (($_SESSION['role'] ?? '') === 'partner') ? 'partner.php' : 'dashboard.php';
 }
 ?>
-<a class="brand" href="<?php echo $brandHome; ?>" aria-label="PeriodTracker — home">
+<a class="brand" href="<?php echo $brandHome; ?>" aria-label="Pink Moon — home">
   <span class="brand-mark" aria-hidden="true">
     <svg viewBox="0 0 40 40" role="img">
       <defs>
@@ -28,5 +28,5 @@ if (isset($_SESSION['user_id'])) {
       <circle cx="20" cy="20" r="2.4" fill="url(#ptBrandGrad)"/>
     </svg>
   </span>
-  <span class="brand-word">Period<span>Tracker</span></span>
+  <span class="brand-word">Pink<span>Moon</span></span>
 </a>

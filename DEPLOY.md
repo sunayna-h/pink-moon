@@ -1,4 +1,4 @@
-# 🚀 Deploy PeriodTracker to InfinityFree (free public hosting)
+# 🚀 Deploy Pink Moon to InfinityFree (free public hosting)
 
 This puts your PHP + MySQL app on the internet so **anyone, anywhere** can use it.
 Budget ~20 minutes. You'll get a free URL like `https://yourname.rf.gd`.
